@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Archery Game</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="gameContainer">
+
+    <!-- UI -->
+
+    <div id="topBar">
+
+        <div class="glass">
+            Score:
+            <span id="score">0</span>
+        </div>
+
+        <div class="glass">
+            Level:
+            <span id="level">1</span>
+        </div>
+
+        <div class="glass">
+            Lives:
+            <span id="lives">3</span>
+        </div>
+
+        <button onclick="restartGame()">
+            Restart
+        </button>
+
+    </div>
+
+    <!-- MENU -->
+
+    <div class="overlay" id="menu">
+
+        <h1>Archery</h1>
+
+        <p>Ultimate Bow Master</p>
+
+        <button onclick="startGame()">
+            Start Game
+        </button>
+
+    </div>
+
+    <!-- GAME OVER -->
+
+    <div class="overlay" id="gameOver">
+
+        <h1>Game Over</h1>
+
+        <p id="finalScore">
+            Score: 0
+        </p>
+
+        <button onclick="restartGame()">
+            Play Again
+        </button>
+
+    </div>
+
+    <!-- CANVAS -->
+
+    <canvas id="game"></canvas>
+
+</div>
+
+<script src="fundamentral.js"></script>
+
+</body>
+</html>
